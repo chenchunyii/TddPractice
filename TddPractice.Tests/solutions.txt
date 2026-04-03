@@ -1,0 +1,11 @@
+Prodution Code:
+1. 輸出歌詞
+2. 順序正確
+3. 
+
+
+Test Code:
+1. On the ${"frequency"} day of Christmas
+2. My true love gave to me:
+3. 依照頻率插入歌詞
+4. 插入過得歌詞會在最底下

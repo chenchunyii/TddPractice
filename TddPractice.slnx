@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TddPractice.Core/TddPractice.Core.csproj" />
+  <Project Path="TddPractice.Tests/TddPractice.Tests.csproj" />
+</Solution>
