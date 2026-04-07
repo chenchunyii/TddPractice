@@ -36,5 +36,14 @@ namespace TddPractice.Tests
             Assert.That(anagrams, Has.Member("ba"));
             Assert.That(count, Is.EqualTo(2));
         }
+
+        [Test]
+        public void GenericAnagrams_SingleString_ReturnSameSingleString()
+        {
+            string testSingleString = "c";
+            HashSet<string> anagrams = _anagrams.MakeAnagrams(testSingleString);
+
+            Assert.That(anagrams, Has.Member(testSingleString));
+        }
     }
 }
