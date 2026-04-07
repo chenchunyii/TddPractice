@@ -17,16 +17,23 @@ namespace TddPractice.Tests
             _arrayShuffle = new ArrayShuffle();
         }
 
-        [Test]
-        public void Test1()
+        [TestCase(1, 2)]
+        public void RandomInt_InputMinAndMax_ShouldBeWithRange(int min, int max)
         {
-            int min = 0;
-            int max = 10;
-
             int result = _arrayShuffle.RandomInt(min, max);
 
             Assert.That(result, Is.GreaterThanOrEqualTo(min));
             Assert.That(result, Is.LessThan(max));
+        }
+
+        [Test]
+        public void Shuffle_InputOriginArray_ReturnDifferentFromOrigin()
+        {
+            int[] originArray = new int[] { 0, 1, 2, 3 };
+
+            int[] reuslt = _arrayShuffle.Shuffle(originArray);
+
+            Assert.That(reuslt, Is.Not.SameAs(originArray));
         }
     }
 }
