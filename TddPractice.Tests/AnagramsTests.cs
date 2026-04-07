@@ -64,5 +64,24 @@ namespace TddPractice.Tests
             Assert.That(anagrams, Has.Member(testReapeatedCharactors));
             Assert.That(anagrams.Count, Is.EqualTo(1));
         }
+
+        [Test]
+        public void GenericAnagrams_ThreeCharactors_ReturnAllPermutation()
+        {
+            string testString = "abc";
+            HashSet<string> anagrams = _anagrams.MakeAnagrams(testString);
+
+            HashSet<string> expected = new HashSet<string>
+            {
+                "abc", "acb", "bac", "bca", "cab", "cba"
+            };
+
+            Assert.That(anagrams.Count, Is.EqualTo(expected.Count));
+
+            foreach (string anagram in expected)
+            {
+                Assert.That(anagrams, Has.Member(anagram));
+            }
+        }
     }
 }
