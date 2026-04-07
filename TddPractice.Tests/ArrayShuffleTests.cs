@@ -71,7 +71,17 @@ namespace TddPractice.Tests
 
             int[] result = _arrayShuffle.Shuffle(emptyArray);
 
-            Assert.That(result, Is.EqualTo(emptyArray));
+            Assert.That(result, Is.Empty);
+        }
+
+        [Test]
+        public void Shuffle_InputSingleElement_ReturnSameElement()
+        {
+            int[] singleArray = new int[] { 100 };
+
+            int[] result = _arrayShuffle.Shuffle(singleArray);
+
+            Assert.That(result, Is.EquivalentTo(singleArray));
         }
     }
 }
