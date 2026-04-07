@@ -48,5 +48,20 @@ namespace TddPractice.Tests
 
             Assert.That(reuslt, Is.EquivalentTo(originArray));
         }
+
+        [Test]
+        public void Shuffle_RunManyTimes_ReturnProduceDifferentOrders()
+        {
+            int[] originArray = new int[] { 0, 1, 2, 3, 4, 5 };
+            HashSet<string> results = new HashSet<string>();
+
+            for (int i = 0; i < 100; i++)
+            {
+                string result = string.Join(",", _arrayShuffle.Shuffle(originArray));
+                results.Add(result);
+            }
+
+            Assert.That(results.Count, Is.GreaterThan(1));
+        }
     }
 }
