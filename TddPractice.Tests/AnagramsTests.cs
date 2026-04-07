@@ -25,5 +25,16 @@ namespace TddPractice.Tests
             bool isValid = length > 0;
             Assert.That(isValid, Is.True);
         }
+
+        [TestCase("ab")]
+        public void GenericAnagrams_InputAb_ReturnAbAndBa(string word)
+        {
+            HashSet<string> anagrams = _anagrams.MakeAnagrams(word);
+            int count = anagrams.Count;
+
+            Assert.That(anagrams, Has.Member("ab"));
+            Assert.That(anagrams, Has.Member("ba"));
+            Assert.That(count, Is.EqualTo(2));
+        }
     }
 }
