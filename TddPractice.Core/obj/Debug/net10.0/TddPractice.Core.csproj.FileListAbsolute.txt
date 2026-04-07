@@ -9,3 +9,4 @@
 /home/chun/applications/cyber_dojo/TddPractice/TddPractice.Core/obj/Debug/net10.0/refint/TddPractice.Core.dll
 /home/chun/applications/cyber_dojo/TddPractice/TddPractice.Core/obj/Debug/net10.0/TddPractice.Core.pdb
 /home/chun/applications/cyber_dojo/TddPractice/TddPractice.Core/obj/Debug/net10.0/ref/TddPractice.Core.dll
+/home/chun/applications/cyber_dojo/TddPractice/TddPractice.Core/obj/Debug/net10.0/TddPractice.Core.sourcelink.json
