@@ -36,6 +36,17 @@ namespace TddPractice.Tests
             int[] reuslt = _arrayShuffle.Shuffle(originArray);
 
             Assert.That(reuslt, Is.Not.SameAs(originArray));
+            Assert.That(reuslt.Length, Is.EqualTo(originArray.Length));
+        }
+
+        [Test]
+        public void Shuffle_InputOriginArray_ReturnPermutationOfOriginArray()
+        {
+            int[] originArray = new int[] { 0, 1, 2, 3, 4, 5 };
+
+            int[] reuslt = _arrayShuffle.Shuffle(originArray);
+
+            Assert.That(reuslt, Is.EquivalentTo(originArray));
         }
     }
 }
