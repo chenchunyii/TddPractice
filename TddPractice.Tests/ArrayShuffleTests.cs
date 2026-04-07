@@ -63,5 +63,15 @@ namespace TddPractice.Tests
 
             Assert.That(results.Count, Is.GreaterThan(1));
         }
+
+        [Test]
+        public void Shuffle_InputEmptyArray_ReturnSameElement()
+        {
+            int[] emptyArray = new int[] { };
+
+            int[] result = _arrayShuffle.Shuffle(emptyArray);
+
+            Assert.That(result, Is.EqualTo(emptyArray));
+        }
     }
 }
