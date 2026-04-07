@@ -45,5 +45,14 @@ namespace TddPractice.Tests
 
             Assert.That(anagrams, Has.Member(testSingleString));
         }
+
+        [Test]
+        public void GenericAnagrams_EmptyString_RetrunEmptyString()
+        {
+            string testEmptyString = "";
+            HashSet<string> anagrams = _anagrams.MakeAnagrams(testEmptyString);
+
+            Assert.That(anagrams, Has.Member(testEmptyString));
+        }
     }
 }
