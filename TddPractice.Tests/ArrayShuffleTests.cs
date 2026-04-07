@@ -18,6 +18,8 @@ namespace TddPractice.Tests
         }
 
         [TestCase(1, 2)]
+        [TestCase(2, 200)]
+        [TestCase(11, 111)]
         public void RandomInt_InputMinAndMax_ShouldBeWithRange(int min, int max)
         {
             int result = _arrayShuffle.RandomInt(min, max);
