@@ -20,7 +20,8 @@ namespace TddPractice.Tests
         [TestCase("word")]
         public void MakeAnagrams_CheckLength_ReturnNot0(string word)
         {
-            int length = _anagrams.MakeAnagrams(word);
+            HashSet<string> anagrams = _anagrams.MakeAnagrams(word);
+            int length = anagrams.Count;
             bool isValid = length > 0;
             Assert.That(isValid, Is.True);
         }

@@ -7,6 +7,13 @@ namespace TddPractice.Core
 {
     public class Anagrams
     {
+        public HashSet<string> MakeAnagrams(string word)
+        {
+            HashSet<string> result = new HashSet<string>();
 
+            result.Add(word);
+
+            return result;
+        }
     }
 }
