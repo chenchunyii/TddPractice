@@ -9,8 +9,8 @@ namespace TddPractice.Core
     {
         public int RandomInt(int min, int max)
         {
-
-            throw new NotImplementedException();
+            Random rnd = new Random();
+            return rnd.Next(min, max);
         }
 
     }
