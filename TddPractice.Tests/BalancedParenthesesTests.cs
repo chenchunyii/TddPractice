@@ -17,7 +17,11 @@ namespace TddPractice.Tests
         }
 
         [TestCase("()")]
-        public void Test1(string s)
+        [TestCase("{}")]
+        [TestCase("[]")]
+        [TestCase("[{}]")]
+        [TestCase("([{}])")]
+        public void CheckStringBalance_InputBalancedParentheses_ReturnTrue(string s)
         {
             bool isBalanced = _balancedParentheses.CheckStringBalance(s);
             Assert.That(isBalanced, Is.True);
