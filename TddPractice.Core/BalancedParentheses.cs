@@ -9,7 +9,7 @@ namespace TddPractice.Core
     {
         public bool CheckStringBalance(string s)
         {
-            if (s.Length == 0) return false;
+            if (s.Length == 0 || s.Length % 2 != 0) return false;
 
             Dictionary<char, char> map = new Dictionary<char, char>()
             {
