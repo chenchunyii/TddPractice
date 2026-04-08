@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TddPractice.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+25f44ce71fb4a88de11a29b3861a422cefdba8b6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b5dbb26a83244ad21517bd3db8a69ee360ca03dc")]
 [assembly: System.Reflection.AssemblyProductAttribute("TddPractice.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TddPractice.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -9,7 +9,8 @@ namespace TddPractice.Core
     {
         public bool CheckStringBalance(string s)
         {
-            if (s.Length == 0 || s.Length % 2 != 0) return false;
+            if (string.IsNullOrEmpty(s)) return true;
+            if (s.Length % 2 != 0) return false;
 
             Dictionary<char, char> map = new Dictionary<char, char>()
             {
@@ -27,13 +28,14 @@ namespace TddPractice.Core
                 }
                 else
                 {
+                    if (stack.Count == 0) return false;
                     char pop = stack.Pop();
                     if (map[c] != pop) return false;
                 }
 
             }
 
-            return true;
+            return stack.Count == 0;
         }
     }
 }
