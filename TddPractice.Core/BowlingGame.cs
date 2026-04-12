@@ -11,11 +11,11 @@ namespace TddPractice.Core
         {
             if (!isValidGame(game)) return null;
 
-            List<int>? scores = ParseBalls(game);
+            List<int>? balls = ParseBalls(game);
 
-            if (scores == null || scores.Count == 0) return null;
+            if (balls == null || balls.Count == 0) return null;
 
-            return scores.Sum();
+            return CalculateScore(balls);
         }
 
         private bool isValidGame(string game)
@@ -46,6 +46,34 @@ namespace TddPractice.Core
                 }
             }
             return balls;
+        }
+
+        private int CalculateScore(List<int> balls)
+        {
+            int score = 0;
+            int i = 0; // index
+
+            for (int frame = 0; frame < 10; frame++)
+            {
+                if (balls[i] == 10) // strike
+                {
+                    score += 10 + balls[i + 1] + balls[i + 2];
+                    i += 1;
+                }
+                else if (balls[i] + balls[i + 1] == 10) // spare
+                {
+                    score += 10 + balls[i + 2];
+                    i += 2;
+                }
+                else
+                {
+                    score += balls[i] + balls[i + 1];
+                    i += 2;
+                }
+            }
+
+            return score;
+
         }
     }
 }
