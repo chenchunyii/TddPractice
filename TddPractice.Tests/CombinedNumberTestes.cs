@@ -44,5 +44,15 @@ namespace TddPractice.Tests
 
             Assert.That(result, Is.EqualTo(expected));
         }
+
+        [TestCase(new int[] { 0, 0 }, "0")]
+        [TestCase(new int[] { 0, 0, 0 }, "0")]
+        [TestCase(new int[] { 0, 0, 0, 0, 0, 0 }, "0")]
+        public void FindLargestNumber_AllZero_ReturnZero(int[] input, string expected)
+        {
+            string? result = _combinedNumber.FindLargestNumber(input);
+
+            Assert.That(result, Is.EqualTo(expected));
+        }
     }
 }

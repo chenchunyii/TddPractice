@@ -28,6 +28,8 @@ namespace TddPractice.Core
                 return ba.CompareTo(ab);
             });
 
+            if (stringNums[0] == "0") return "0";
+
             return string.Join("", stringNums);
         }
     }
