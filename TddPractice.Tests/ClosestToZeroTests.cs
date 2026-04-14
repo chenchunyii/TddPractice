@@ -25,5 +25,15 @@ namespace TddPractice.Tests
 
             Assert.That(result, Is.Null);
         }
+
+        [TestCase(new int[] { 1 }, 1)]
+        [TestCase(new int[] { 22 }, 22)]
+        [TestCase(new int[] { 333 }, 333)]
+        public void FindTheClosestToZero_SingleElement_RetrunSameElement(int[] input, int excepted)
+        {
+            int? result = _closestToZero.FindTheClosestToZero(input);
+
+            Assert.That(result, Is.EqualTo(excepted));
+        }
     }
 }

@@ -11,6 +11,9 @@ namespace TddPractice.Core
         {
             if (nums == null || nums.Length == 0) return null;
 
+            int length = nums!.Length;
+            if (length == 1) return nums[0];
+
             return 0;
         }
     }
