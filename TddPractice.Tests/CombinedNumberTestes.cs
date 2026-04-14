@@ -16,12 +16,13 @@ namespace TddPractice.Tests
             _combinedNumber = new CombinedNumber();
         }
 
-        [Test]
-        public void Test1()
+        [TestCase(null)]
+        [TestCase(new int[] { })]
+        public void FindLargestNumber_EmptyOrNullInput_RetrunNull(int[]? input)
         {
-            string result = _combinedNumber.FindLargestNumber();
+            string? result = _combinedNumber.FindLargestNumber(input);
 
-            Assert.That(result, Is.EqualTo(""));
+            Assert.That(result, Is.Null);
         }
     }
 }

@@ -7,9 +7,11 @@ namespace TddPractice.Core
 {
     public class CombinedNumber
     {
-        public string FindLargestNumber()
+        public string? FindLargestNumber(int[]? nums)
         {
-            return "";
+            if (nums == null || nums.Length == 0) return null;
+
+            return null;
         }
     }
 }
