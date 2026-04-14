@@ -14,7 +14,21 @@ namespace TddPractice.Core
             int length = nums.Length;
             if (length == 1) return nums[0].ToString();
 
-            return null;
+            string[] stringNums = new string[length];
+
+            for (int i = 0; i < length; i++)
+            {
+                stringNums[i] = nums[i].ToString();
+            }
+
+            stringNums.Sort((a, b) =>
+            {
+                string ab = a + b;
+                string ba = b + a;
+                return ba.CompareTo(ab);
+            });
+
+            return string.Join("", stringNums);
         }
     }
 }

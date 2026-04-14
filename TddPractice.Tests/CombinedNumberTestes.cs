@@ -34,5 +34,15 @@ namespace TddPractice.Tests
 
             Assert.That(result, Is.EqualTo(expected));
         }
+
+        [TestCase(new int[] { 50, 2, 1, 9 }, "95021")]
+        [TestCase(new int[] { 5, 50, 56 }, "56550")]
+        [TestCase(new int[] { 420, 42, 423 }, "42423420")]
+        public void FindLargestNumber_GeneralInput_ReturnLargestNumber(int[] input, string expected)
+        {
+            string? result = _combinedNumber.FindLargestNumber(input);
+
+            Assert.That(result, Is.EqualTo(expected));
+        }
     }
 }
