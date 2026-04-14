@@ -7,8 +7,10 @@ namespace TddPractice.Core
 {
     public class ClosestToZero
     {
-        public int FindTheClosestToZero()
+        public int? FindTheClosestToZero(int[]? nums)
         {
+            if (nums == null || nums.Length == 0) return null;
+
             return 0;
         }
     }

@@ -17,11 +17,13 @@ namespace TddPractice.Tests
             _closestToZero = new ClosestToZero();
         }
 
-        [Test]
-        public void Test1()
+        [TestCase(null)]
+        [TestCase(new int[] { })]
+        public void FindTheClosestToZero_NullOrEmptyInput_ReturnNull(int[]? input)
         {
-            int result = _closestToZero.FindTheClosestToZero();
-            Assert.Pass();
+            int? result = _closestToZero.FindTheClosestToZero(input);
+
+            Assert.That(result, Is.Null);
         }
     }
 }
