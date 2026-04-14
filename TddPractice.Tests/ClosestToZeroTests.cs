@@ -49,12 +49,12 @@ namespace TddPractice.Tests
         [TestCase(new int[] { 1, 2, 3, 4, 5 }, 1)]
         [TestCase(new int[] { 2, 3, 4, 5 }, 2)]
         [TestCase(new int[] { 3, 4, 5 }, 3)]
+        [TestCase(new int[] { 3, 4, 5, 0 }, 0)]
         public void FindTheClosestToZero_GeneralInput_ReturnCorrectEelement(int[] input, int excepted)
         {
             int? result = _closestToZero.FindTheClosestToZero(input);
 
             Assert.That(result, Is.EqualTo(excepted));
         }
-
     }
 }
