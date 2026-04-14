@@ -25,5 +25,12 @@ namespace TddPractice.Tests
 
             Assert.That(result, Is.Null);
         }
+
+        public void CountWays_ZeroCent_ReturnZero()
+        {
+            int? result = _countCoins.CountWays(0);
+
+            Assert.That(result, Is.EqualTo(0));
+        }
     }
 }
