@@ -7,8 +7,9 @@ namespace TddPractice.Core
 {
     public class CountCoins
     {
-        public int CountWays()
+        public int? CountWays(int n)
         {
+            if (n < 0) return null;
             return 0;
         }
     }

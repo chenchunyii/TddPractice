@@ -16,11 +16,14 @@ namespace TddPractice.Tests
             _countCoins = new CountCoins();
         }
 
-        [Test]
-        public void Test1()
+        [TestCase(-1)]
+        [TestCase(-22)]
+        [TestCase(-333)]
+        public void CountWays_NegativeAmount_ReturnNull(int input)
         {
-            int result = _countCoins.CountWays();
-            Assert.That(result, Is.EqualTo(0));
+            int? result = _countCoins.CountWays(input);
+
+            Assert.That(result, Is.Null);
         }
     }
 }
