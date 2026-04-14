@@ -24,5 +24,15 @@ namespace TddPractice.Tests
 
             Assert.That(result, Is.Null);
         }
+
+        [TestCase(new int[] { 1 }, "1")]
+        [TestCase(new int[] { 111 }, "111")]
+        [TestCase(new int[] { 111111 }, "111111")]
+        public void FindLargestNumber_SingleElement_ReturnThatElement(int[] input, string expected)
+        {
+            string? result = _combinedNumber.FindLargestNumber(input);
+
+            Assert.That(result, Is.EqualTo(expected));
+        }
     }
 }
