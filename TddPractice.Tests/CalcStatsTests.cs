@@ -17,11 +17,15 @@ namespace TddPractice.Tests
             _calcStats = new CalcStats();
         }
 
-        [Test]
-        public void Test1()
+        [TestCase(new int[] { 6, 9, 15, -2, 92, 11 })]
+        public void CalcStats_InputNums_ReturnCorrectData(int[] input)
         {
-            CalcStats result = _calcStats.CalculateSummaryStatistics();
-            Assert.Pass();
+            StatisticsResult? result = _calcStats.CalculateSummaryStatistics(input);
+
+            Assert.That(result!.Min, Is.EqualTo(-2));
+            Assert.That(result!.Max, Is.EqualTo(92));
+            Assert.That(result!.Length, Is.EqualTo(6));
+            Assert.That(result!.Avg, Is.EqualTo(21.833333).Within(0.000001));
         }
     }
 }
