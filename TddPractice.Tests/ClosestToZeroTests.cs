@@ -35,5 +35,16 @@ namespace TddPractice.Tests
 
             Assert.That(result, Is.EqualTo(excepted));
         }
+
+        [TestCase(new int[] { 1, -1 }, 1)]
+        [TestCase(new int[] { 1, -1, 2, -2 }, 1)]
+        [TestCase(new int[] { 2, -2, 3, 4, 5, -2 }, 2)]
+        public void FindTheClosestToZero_Tie_RetrunPositive(int[] input, int excepted)
+        {
+            int? result = _closestToZero.FindTheClosestToZero(input);
+
+            Assert.That(result, Is.EqualTo(excepted));
+        }
+
     }
 }

@@ -14,7 +14,7 @@ namespace TddPractice.Core
             int length = nums!.Length;
             if (length == 1) return nums[0];
 
-            return 0;
+            return nums.MinBy(n => Math.Abs(n));
         }
     }
 }
