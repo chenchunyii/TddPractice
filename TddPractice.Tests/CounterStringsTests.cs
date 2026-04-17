@@ -27,11 +27,21 @@ namespace TddPractice.Tests
         }
 
         [TestCase(0)]
-        public void GenerateCounterString_ZeroInput_ReturnNull(int input)
+        public void GenerateCounterString_ZeroInput_ReturnEmpty(int input)
         {
             string? result = _counterStrings.GenerateCounterString(input);
 
-            Assert.That(result, Is.Null);
+            Assert.That(result, Is.Empty);
+        }
+
+        [TestCase(5, "*3*5*")]
+        [TestCase(10, "*3*5*7*10*")]
+        [TestCase(35, "2*4*6*8*11*14*17*20*23*26*29*32*35*")]
+        public void GenerateCounterString_GeneralInput_RetrunCorrectString(int input, string expected)
+        {
+            string? result = _counterStrings.GenerateCounterString(input);
+
+            Assert.That(result, Is.EqualTo(expected));
         }
     }
 }
