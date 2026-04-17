@@ -9,7 +9,7 @@ namespace TddPractice.Core
     {
         public string? GenerateCounterString(int length)
         {
-            if (length < 0) return null;
+            if (length <= 0) return null;
             return "";
         }
     }

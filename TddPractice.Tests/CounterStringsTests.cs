@@ -25,5 +25,13 @@ namespace TddPractice.Tests
 
             Assert.That(result, Is.Null);
         }
+
+        [TestCase(0)]
+        public void GenerateCounterString_ZeroInput_ReturnNull(int input)
+        {
+            string? result = _counterStrings.GenerateCounterString(input);
+
+            Assert.That(result, Is.Null);
+        }
     }
 }
