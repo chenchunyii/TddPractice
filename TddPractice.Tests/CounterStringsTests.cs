@@ -54,5 +54,30 @@ namespace TddPractice.Tests
 
             Assert.That(result!.Length, Is.EqualTo(input));
         }
+
+        [TestCase(9)]
+        [TestCase(99)]
+        public void GenerateCounterString_AnyLength_EachNumberPointsToNextAsterisk(int input)
+        {
+            string? result = _counterStrings.GenerateCounterString(input);
+
+            int i = 0;
+            while (i < result!.Length)
+            {
+                if (result[i] == '*')
+                {
+                    i++;
+                    continue;
+                }
+
+                int start = i;
+                while (i < result.Length && result[i] != '*') i++;
+
+                int parseInt = int.Parse(result[start..i]);
+                int actualPosition = i + 1;
+
+                Assert.That(parseInt, Is.EqualTo(actualPosition));
+            }
+        }
     }
 }
