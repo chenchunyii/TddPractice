@@ -43,5 +43,16 @@ namespace TddPractice.Tests
 
             Assert.That(result, Is.EqualTo(expected));
         }
+
+        [TestCase(50)]
+        [TestCase(100)]
+        [TestCase(123)]
+        [TestCase(999)]
+        public void GenerateCounterString_AnyLength_RetrunSameInputLengthString(int input)
+        {
+            string? result = _counterStrings.GenerateCounterString(input);
+
+            Assert.That(result!.Length, Is.EqualTo(input));
+        }
     }
 }
