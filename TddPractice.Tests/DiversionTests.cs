@@ -24,5 +24,15 @@ namespace TddPractice.Tests
 
             Assert.That(result, Is.Null);
         }
+
+        [TestCase(1, 2)]
+        [TestCase(2, 3)]
+        [TestCase(3, 5)]
+        public void CountNoAdjacentOnes_GeneralInput_ReturnCorrectCount(int input, int expected)
+        {
+            int? result = _diversion.CountNoAdjacentOnes(input);
+
+            Assert.That(result, Is.EqualTo(expected));
+        }
     }
 }
