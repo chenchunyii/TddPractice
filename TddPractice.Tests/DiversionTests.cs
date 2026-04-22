@@ -16,11 +16,13 @@ namespace TddPractice.Tests
             _diversion = new Diversion();
         }
 
-        [Test]
-        public void Test1()
+        [TestCase(0)]
+        [TestCase(-1)]
+        public void CountNoAdjacentOnes_ZeroOrNegativeInput_ReturnZero(int input)
         {
-            int result = _diversion.CountNoAdjacentOnes();
-            Assert.Pass();
+            int? result = _diversion.CountNoAdjacentOnes(input);
+
+            Assert.That(result, Is.Null);
         }
     }
 }
