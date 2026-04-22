@@ -28,6 +28,9 @@ namespace TddPractice.Tests
         [TestCase(1, 2)]
         [TestCase(2, 3)]
         [TestCase(3, 5)]
+        [TestCase(4, 8)]
+        [TestCase(5, 13)]
+        [TestCase(10, 144)]
         public void CountNoAdjacentOnes_GeneralInput_ReturnCorrectCount(int input, int expected)
         {
             int? result = _diversion.CountNoAdjacentOnes(input);
